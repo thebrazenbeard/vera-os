@@ -19,6 +19,8 @@ from veraos.lifecycle_state import (
 from veraos.pid1 import boot_marker, main as pid1_main, prepare_boot_state
 
 
+import utils.transport
+import utils.session
 BOOT_CONTRACT = ROOT / "architecture" / "os" / "VERA_OS_BOOT_CONTRACT_V1.json"
 COMPOSITION = ROOT / "architecture" / "portfolio" / "VERA_OS_PORTFOLIO_COMPOSITION_V1.json"
 CAPABILITY_MAP = ROOT / "architecture" / "capabilities" / "VERA_OS_PORTFOLIO_CAPABILITY_MAP_V1.json"
